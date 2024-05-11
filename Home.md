@@ -1,5 +1,5 @@
 <p align="center">
-<h2>Welcome to Five days Training Program on Bioinformatics and Genomics, NIAB, Hyderabad <br>(20th - 24th May 2024)  <br>
+<h2>Welcome to five day NGS data analysis workshop, NIAB, Hyderabad <br>(20th - 24th May 2024)  <br>
          
 </p>
 <br>
