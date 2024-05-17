@@ -1,0 +1,1 @@
+Welcome to five day NGS data analysis workshop, NIAB, Hyderabad (20th - 24th May 2024) 
