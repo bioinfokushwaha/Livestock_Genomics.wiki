@@ -9,10 +9,10 @@
 
 
 
-**To get internet access:** [[http://172.18.0.100:1000/keepalive?0308020d0c0d0d04]]
+[To get internet access](http://172.18.0.100:1000/keepalive?0308020d0c0d0d04)
 
 Internet Credential
 
 User Name: ngs1/ngs2
 
-Pwd : Karyashala24
+Pwd: Karyashala24
