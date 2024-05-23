@@ -120,5 +120,4 @@ BiocManager::install("fgsea")
 
 ## Gene expression demo and tutorial
 
-[Gene Expression Analysis:](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/Gene_Expression_Analysis.zip)
-
+[Gene Expression Analysis](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/Gene_Expression_Analysis.zip)
