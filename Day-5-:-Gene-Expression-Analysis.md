@@ -2,12 +2,12 @@
 
 ### Arithmetic with R
 In its most basic form, R can be used as a simple calculator. Consider the following arithmetic operators: <br>
-Addition: + <br>
-Subtraction: - <br>
-Multiplication: * <br>
-Division: / <br>
-Exponentiation: ^ <br>
-Modulo: %% <br>
+* Addition: + <br>
+* Subtraction: - <br>
+* Multiplication: * <br>
+* Division: / <br>
+* Exponentiation: ^ <br>
+* Modulo: %% <br>
 
 ```
 # An addition
