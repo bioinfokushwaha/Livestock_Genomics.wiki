@@ -96,25 +96,38 @@ names(poker_vector) <- c("Monday", "Tuesday", "Wednesday", "Thursday", "Friday")
 ```
 
 
-### Gene expression 
+## Gene expression 
+
 For gene expression analysis, we need to install some R libraries which are given below. Copy and paste on R console
 
-A) Install R (any version) and RStudio
-B) Install the following R packages using install.packages() 
-install.packages("BiocManager")
-install.packages("tidyverse")
-install.packages("stringr")
-install.packages("ggplot2")
+### A) Install R (any version) and RStudio
+
+### B) Install the following R packages using install.packages() 
+
+* install.packages("BiocManager")
+
+* install.packages("tidyverse")
+
+* install.packages("stringr")
+
+* install.packages("ggplot2")
 
 
-B) Install the following R packages using BiocManager
-BiocManager::install("biomaRt")
-BiocManager::install("limma")
-BiocManager::install("edgeR")
-BiocManager::install("clusterProfiler")
-BiocManager::install("enrichplot")
-BiocManager::install("EnrichmentBrowser")
-BiocManager::install("fgsea")
+### C) Install the following R packages using BiocManager
+
+* BiocManager::install("biomaRt")
+
+* BiocManager::install("limma")
+
+* BiocManager::install("edgeR")
+
+* BiocManager::install("clusterProfiler")
+
+* BiocManager::install("enrichplot")
+
+* BiocManager::install("EnrichmentBrowser")
+
+* BiocManager::install("fgsea")
 
 
 
