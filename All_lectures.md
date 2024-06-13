@@ -1,5 +1,5 @@
 ### Day1
-[Intro-to-bioinformatics](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2A.-Day-1:-Introduction-to-bioinformatics)
+[Introduction-to-bioinformatics](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2A.-Day-1:-Introduction-to-bioinformatics)
 
 [Biological_databases](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2B.-Day-1:-Biological-databases-and-bioinformatics-e%E2%80%90resources-(Hands-on-Session))
 
@@ -38,7 +38,7 @@
 
 [Long_Non-codingRNA_Lecture & Hnads-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-identification-Long-Coding-RNA)
 
-[Variant_calling_Lecture-Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
+[Variant_calling_Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
 
 ### Day5
 [Gene-Expression-Analysis_Lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5A.-Day-5-:-Gene-Expression-Analysis)
