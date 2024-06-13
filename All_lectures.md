@@ -36,7 +36,9 @@
 ### Day4
 [GWAS_Lecture & Hands-on-session_By_Dr.Ravi_Gandham](https://github.com/GandhamShree/GWAS_tutorial/tree/main)
 
-[Long_Non-codingRNA_Lecture & Hnads-on-session_byDr.ShaileasKumar](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-identification-Long-Coding-RNA)
+[Long_Non-codingRNA_Lecture_byDr.ShaileshKumar](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/LncrRNA_analysis.pptx)
+
+[Long_Non-codingRNA_Lecture & Hnads-on-session_byDr.ShaileshKumar](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-identification-Long-Coding-RNA)
 
 [Variant_calling_Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
 
