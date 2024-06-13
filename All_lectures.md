@@ -20,6 +20,8 @@
 
 [ Quality control](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3C.-Day-2-:-Quality-control)
 
+[]
+
 
 ### Login to server
 ```
