@@ -18,9 +18,16 @@
 ### Day2
 [High throughput genomic data processing and analysis workflow](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3B.-Day-2:-NGS-data:Quality-Assessment,-Control-and-Mapping-(Lecture-cum-Hands-on-Session))
 
-[ Quality control](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3C.-Day-2-:-Quality-control)
+[Quality control](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3C.-Day-2-:-Quality-control)
 
-[]
+[Mapping_Lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/Mapping.pdf)
+
+[Mapping_Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3D.-Day2-Read-mapping-and-Post-mapping-analysis)
+
+### Day3
+[Genome and transcriptome assembly methods and strategies](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4A.-Day-3.-Genome-and-transcriptome-assembly-methods-and-strategies))
+
+[Genome and transcriptome assembly methods and strategies-Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/6A.-Long-and-short-read-Genome-Assembly)
 
 
 ### Login to server
