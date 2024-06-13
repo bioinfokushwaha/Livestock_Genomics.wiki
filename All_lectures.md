@@ -1,0 +1,21 @@
+### Day1
+[Intro-to-bioinformatics](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2A.-Day-1:-Introduction-to-bioinformatics)
+
+[Biological_databases](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2B.-Day-1:-Biological-databases-and-bioinformatics-e%E2%80%90resources-(Hands-on-Session))
+
+[Exploration-of-Gene-analysis-tools](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2C.-Day-1:-Exploration-of-Gene-analysis-tools,-primer-designing-and-optimization-(Lecuture-cum-Hands-on-Session))
+
+[Unix_for_Biologist](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/Lecture_Unix_for_Biologist.pptx)
+
+[How_to_use_BCF_Server](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2E.-Day-1-:-How-can-I-use-NIAB-BCF-server-(Hands-on-Session))
+
+[Unix_system](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2F.-Day-1:-How-to-Work-on-Unix-System-(Hands-on-Session))
+
+[Unix_for_genomics_data_processing](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3A.-Day-2:-Unix-essential-for-genomics-data-processing-and-analysis-(Hands-on-Session))
+
+[Sequencing_lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/Advances_in_sequencing_technology_and_its_application.pdf)
+
+### Login to server
+```
+ssh -X nanobioinfo22@172.18.0.91
+Password 123456
