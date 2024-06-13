@@ -18,7 +18,7 @@
 ### Day2
 [High throughput genomic data processing and analysis workflow](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3B.-Day-2:-NGS-data:Quality-Assessment,-Control-and-Mapping-(Lecture-cum-Hands-on-Session))
 
-[Quality control](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3C.-Day-2-:-Quality-control)
+[Quality control lecture & Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3C.-Day-2-:-Quality-control)
 
 [Mapping_Lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/Mapping.pdf)
 
@@ -27,21 +27,21 @@
 ### Day3
 [Genome and transcriptome assembly methods and strategies](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4A.-Day-3.-Genome-and-transcriptome-assembly-methods-and-strategies))
 
-[Long and short read Genome Assembly Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/6A.-Long-and-short-read-Genome-Assembly)
+[ Genome and transcriptome Assembly Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/6A.-Long-and-short-read-Genome-Assembly)
 
 [ Genome Transcriptome annotation method and strategies](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-3.-Genome-Trancriptome-annotation-method-and-stratgies)
 
 [Variant_calling_Lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
 
 ### Day4
-[GWAS](https://github.com/GandhamShree/GWAS_tutorial/tree/main)
+[GWAS_Lecture & Hands-on-session](https://github.com/GandhamShree/GWAS_tutorial/tree/main)
 
-[Long_Non-codingRNA](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-identification-Long-Coding-RNA)
+[Long_Non-codingRNA_Lecture & Hnads-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-identification-Long-Coding-RNA)
 
 [Variant_calling_Lecture-Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
 
 ### Day5
-[Gene-Expression-Analysis](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5A.-Day-5-:-Gene-Expression-Analysis)
+[Gene-Expression-Analysis_Lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5A.-Day-5-:-Gene-Expression-Analysis)
 
 [Gene-Expression-Analysis_Code](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5B.-Day5-Code-and-Scripts)
 
