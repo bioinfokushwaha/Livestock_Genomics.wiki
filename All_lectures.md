@@ -31,6 +31,21 @@
 
 [ Genome Transcriptome annotation method and strategies](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-3.-Genome-Trancriptome-annotation-method-and-stratgies)
 
+[Variant_calling_Lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
+
+### Day4
+[GWAS](https://github.com/GandhamShree/GWAS_tutorial/tree/main)
+
+[Long_Non-codingRNA](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-identification-Long-Coding-RNA)
+
+[Variant_calling_Lecture-Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
+
+### Day4
+[Gene-Expression-Analysis](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5A.-Day-5-:-Gene-Expression-Analysis)
+
+[Gene-Expression-Analysis_Code](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5B.-Day5-Code-and-Scripts)
+
+
 
 ### Login to server
 ```
