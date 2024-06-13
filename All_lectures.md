@@ -16,8 +16,8 @@
 [Sequencing_lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/Advances_in_sequencing_technology_and_its_application.pdf)
 
 ### Day2
-[NGS_Data_QC] (https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3B.-Day-2:-NGS-data:Quality-Assessment,-Control-and-Mapping-(Lecture-cum-Hands-on-Session))
-(https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3C.-Day-2-:-Quality-control)
+
+[NGS_Data_QC](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3B.-Day-2:-NGS-data:Quality-Assessment,-Control-and-Mapping-(Lecture-cum-Hands-on-Session))(https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3C.-Day-2-:-Quality-control)
 
 
 ### Login to server
