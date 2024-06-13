@@ -1,5 +1,5 @@
 ### Day1
-[Introduction-to-bioinformatics](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2A.-Day-1:-Introduction-to-bioinformatics)
+[Introduction-to-bioinformatics_by_Dr.Sarika](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2A.-Day-1:-Introduction-to-bioinformatics)
 
 [Biological_databases](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/2B.-Day-1:-Biological-databases-and-bioinformatics-e%E2%80%90resources-(Hands-on-Session))
 
@@ -13,7 +13,7 @@
 
 [Unix_for_genomics_data_processing](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3A.-Day-2:-Unix-essential-for-genomics-data-processing-and-analysis-(Hands-on-Session))
 
-[Sequencing_lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/Advances_in_sequencing_technology_and_its_application.pdf)
+[Sequencing_lecture_by_Dr.Yashpal](https://github.com/bioinfokushwaha/Livestock_Genomics/blob/master/Data/Advances_in_sequencing_technology_and_its_application.pdf)
 
 ### Day2
 [High throughput genomic data processing and analysis workflow](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3B.-Day-2:-NGS-data:Quality-Assessment,-Control-and-Mapping-(Lecture-cum-Hands-on-Session))
@@ -31,17 +31,17 @@
 
 [ Genome Transcriptome annotation method and strategies](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-3.-Genome-Trancriptome-annotation-method-and-stratgies)
 
-[Variant_calling_Lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
+[Variant_calling_Lecture_By_Mr.SarwarAzam](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
 
 ### Day4
-[GWAS_Lecture & Hands-on-session](https://github.com/GandhamShree/GWAS_tutorial/tree/main)
+[GWAS_Lecture & Hands-on-session_By_Dr.Ravi_Gandham](https://github.com/GandhamShree/GWAS_tutorial/tree/main)
 
-[Long_Non-codingRNA_Lecture & Hnads-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-identification-Long-Coding-RNA)
+[Long_Non-codingRNA_Lecture & Hnads-on-session_byDr.ShaileasKumar](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-identification-Long-Coding-RNA)
 
 [Variant_calling_Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-4.-Variant-Calling)
 
 ### Day5
-[Gene-Expression-Analysis_Lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5A.-Day-5-:-Gene-Expression-Analysis)
+[Gene-Expression-Analysis_Lecture_by_Dr.Abhishek_Subramanian](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5A.-Day-5-:-Gene-Expression-Analysis)
 
 [Gene-Expression-Analysis_Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5B.-Day5-Code-and-Scripts)
 
