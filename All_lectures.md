@@ -25,7 +25,7 @@
 [Mapping_Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/3D.-Day2-Read-mapping-and-Post-mapping-analysis)
 
 ### Day3
-[Genome and transcriptome assembly methods and strategies](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4A.-Day-3.-Genome-and-transcriptome-assembly-methods-and-strategies))
+[Genome and transcriptome assembly methods and strategies](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4A.-Day-3.-Genome-and-transcriptome-assembly-methods-and-strategies)
 
 [ Genome and transcriptome Assembly Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/6A.-Long-and-short-read-Genome-Assembly)
 
@@ -43,7 +43,7 @@
 ### Day5
 [Gene-Expression-Analysis_Lecture](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5A.-Day-5-:-Gene-Expression-Analysis)
 
-[Gene-Expression-Analysis_Code](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5B.-Day5-Code-and-Scripts)
+[Gene-Expression-Analysis_Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/5B.-Day5-Code-and-Scripts)
 
 
 
