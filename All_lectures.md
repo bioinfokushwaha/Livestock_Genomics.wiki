@@ -27,7 +27,9 @@
 ### Day3
 [Genome and transcriptome assembly methods and strategies](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4A.-Day-3.-Genome-and-transcriptome-assembly-methods-and-strategies))
 
-[Genome and transcriptome assembly methods and strategies-Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/6A.-Long-and-short-read-Genome-Assembly)
+[Long and short read Genome Assembly Hands-on-session](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/6A.-Long-and-short-read-Genome-Assembly)
+
+[ Genome Transcriptome annotation method and strategies](https://github.com/bioinfokushwaha/Livestock_Genomics/wiki/4B.-Day-3.-Genome-Trancriptome-annotation-method-and-stratgies)
 
 
 ### Login to server
